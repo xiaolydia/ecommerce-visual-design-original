@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>{{产品名}} · 卡片组（卖点 + 场景）</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* 卡片组独立展示页 */
+    body { padding: 48px 0; }
+    h1 { text-align: center; font-size: 28px; margin: 24px 0; }
+  </style>
+</head>
+<body>
+
+  <!-- 卖点卡片组 -->
+  <div class="container">
+    <h1>🎯 卖点卡片组</h1>
+    <div class="features">
+      <div class="feature-card">
+        <div class="icon">🌱</div>
+        <h3>{{卖点 1 标题}}</h3>
+        <p>{{卖点 1 说明，15-30 字}}</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">✨</div>
+        <h3>{{卖点 2 标题}}</h3>
+        <p>{{卖点 2 说明}}</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🚚</div>
+        <h3>{{卖点 3 标题}}</h3>
+        <p>{{卖点 3 说明}}</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">💝</div>
+        <h3>{{卖点 4 标题}}</h3>
+        <p>{{卖点 4 说明}}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 场景卡片组 -->
+  <div class="container" style="margin-top: 72px;">
+    <h1>🎬 场景卡片组</h1>
+    <div class="scenes">
+      <div class="scene-card">
+        <img class="scene-img" src="images/03_scene_a.jpg" alt="">
+        <div class="scene-body">
+          <h3>{{场景 A 名称}}</h3>
+          <p class="scene-subtitle">{{场景 A 副标题}}</p>
+          <div>
+            <span class="tag">{{标签}}</span>
+            <span class="tag">{{标签}}</span>
+            <span class="tag">{{标签}}</span>
+          </div>
+        </div>
+      </div>
+      <div class="scene-card">
+        <img class="scene-img" src="images/04_scene_b.jpg" alt="">
+        <div class="scene-body">
+          <h3>{{场景 B 名称}}</h3>
+          <p class="scene-subtitle">{{场景 B 副标题}}</p>
+          <div>
+            <span class="tag">{{标签}}</span>
+            <span class="tag">{{标签}}</span>
+          </div>
+        </div>
+      </div>
+      <div class="scene-card">
+        <img class="scene-img" src="images/05_scene_c.jpg" alt="">
+        <div class="scene-body">
+          <h3>{{场景 C 名称}}</h3>
+          <p class="scene-subtitle">{{场景 C 副标题}}</p>
+          <div>
+            <span class="tag">{{标签}}</span>
+            <span class="tag">{{标签}}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

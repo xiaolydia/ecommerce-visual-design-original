@@ -1,0 +1,321 @@
+/* ============================================
+   电商视觉设计系统 - 共享样式
+   遵循米色系 / 简约主义 / 柔光美学
+   ============================================ */
+
+/* --- 基础重置 --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- 设计变量（根据产品调整） --- */
+:root {
+  --bg-main: #F5F1E8;          /* 主米色 */
+  --bg-light: #FDFBF7;         /* 浅米色 */
+  --text-primary: #1F2937;     /* 主文字 */
+  --text-secondary: #6B7280;   /* 副文字 */
+  --brand: #D97706;            /* 品牌主色（焦糖橙，可替换）*/
+  --accent: #15803D;           /* 点缀色（生机绿，可替换）*/
+  --tag-bg: rgba(255, 255, 255, 0.7);
+  --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+}
+
+body {
+  font-family: "PingFang SC", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- 容器与布局 --- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 72px 0;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 48px;
+  letter-spacing: 0.5px;
+}
+
+/* --- 主视觉海报 --- */
+.hero {
+  min-height: 560px;
+  background: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-main) 100%);
+  border-radius: var(--radius-lg);
+  padding: 64px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin: 48px 0;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero-content .subtitle {
+  font-size: 20px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+.hero-image {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: #E5E0D2;
+}
+
+/* --- 标签胶囊 --- */
+.tag {
+  display: inline-block;
+  padding: 6px 16px;
+  background: var(--tag-bg);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+/* --- 卖点卡片组 --- */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.feature-card {
+  background: var(--bg-light);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  box-shadow: var(--card-shadow);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+}
+
+.feature-card .icon {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.feature-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* --- 场景卡片组 --- */
+.scenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.scene-card {
+  background: var(--bg-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+
+.scene-card .scene-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: #E5E0D2;
+}
+
+.scene-card .scene-body {
+  padding: 24px;
+}
+
+.scene-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.scene-card .scene-subtitle {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+/* --- 规格与物流 --- */
+.specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  background: var(--bg-light);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+}
+
+.specs h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.spec-item:last-child {
+  border-bottom: none;
+}
+
+.spec-item span:first-child {
+  color: var(--text-secondary);
+}
+
+.trust-list {
+  list-style: none;
+}
+
+.trust-list li {
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+}
+
+.trust-list li::before {
+  content: "✓";
+  color: var(--accent);
+  font-weight: 700;
+  margin-right: 12px;
+  font-size: 18px;
+}
+
+/* --- CTA 区域 --- */
+.cta {
+  text-align: center;
+  padding: 64px 24px;
+  background: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-main) 100%);
+  border-radius: var(--radius-lg);
+  margin: 48px 0;
+}
+
+.cta h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.cta .price {
+  font-size: 40px;
+  color: var(--brand);
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.cta .price .old {
+  font-size: 20px;
+  color: var(--text-secondary);
+  text-decoration: line-through;
+  margin-left: 12px;
+  font-weight: 400;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 48px;
+  background: var(--brand);
+  color: white;
+  border-radius: var(--radius-pill);
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  margin: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(217, 119, 6, 0.3);
+}
+
+.btn.btn-outline {
+  background: transparent;
+  color: var(--brand);
+  border: 2px solid var(--brand);
+}
+
+/* --- 下载按钮（固定右下角） --- */
+.download-btn {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 999;
+  padding: 14px 28px;
+  background: var(--text-primary);
+  color: white;
+  border-radius: var(--radius-pill);
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+}
+
+/* --- 响应式 --- */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 32px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .specs {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+}

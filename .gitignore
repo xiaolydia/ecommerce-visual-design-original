@@ -1,0 +1,19 @@
+.DS_Store
+Thumbs.db
+
+# Local preview/runtime output
+.playwright-cli/
+.cursor/
+node_modules/
+
+# Generated product packages and screenshots
+*_视觉设计包/
+preview/
+tmp/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

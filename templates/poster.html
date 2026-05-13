@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>{{产品名}} · 主视觉海报</title>
+  <style>
+    body {
+      margin: 0;
+      background: #E5E0D2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: "PingFang SC", "Inter", sans-serif;
+    }
+
+    .poster {
+      width: 900px;
+      height: 1200px;
+      background: linear-gradient(135deg, #FDFBF7 0%, #F5F1E8 100%);
+      border-radius: 24px;
+      padding: 64px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.12);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .poster-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1F2937;
+      letter-spacing: 2px;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 11px;
+      color: #6B7280;
+      letter-spacing: 3px;
+      margin-top: 4px;
+    }
+
+    .badge {
+      padding: 8px 20px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #D97706;
+    }
+
+    .title {
+      font-size: 72px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #1F2937;
+      margin-top: 48px;
+    }
+
+    .subtitle {
+      font-size: 24px;
+      color: #6B7280;
+      margin-top: 16px;
+    }
+
+    .product-image {
+      flex: 1;
+      margin: 32px 0;
+      border-radius: 16px;
+      background: #E5E0D2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9CA3AF;
+      font-size: 14px;
+      /* 替换为真实产品图：background: url('images/01_hero.jpg') center/cover no-repeat */
+    }
+
+    .tags {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(8px);
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: 500;
+      color: #1F2937;
+    }
+
+    .footer {
+      margin-top: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-size: 48px;
+      font-weight: 800;
+      color: #D97706;
+    }
+
+    .price small {
+      font-size: 18px;
+      color: #6B7280;
+      text-decoration: line-through;
+      margin-left: 8px;
+      font-weight: 400;
+    }
+
+    .cta-btn {
+      padding: 20px 48px;
+      background: #D97706;
+      color: white;
+      border-radius: 999px;
+      font-size: 20px;
+      font-weight: 700;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <div class="poster-header">
+      <div class="brand">
+        {{品牌中文名}}
+        <small>{{BRAND EN}}</small>
+      </div>
+      <div class="badge">🎁 限时特惠</div>
+    </div>
+
+    <h1 class="title">{{主标题<br>两行}}</h1>
+    <p class="subtitle">{{副标题：感官描述 + 利益点}}</p>
+
+    <div class="product-image">[产品图位 · 替换为 images/01_hero.jpg]</div>
+
+    <div class="tags">
+      <span class="tag">{{标签 1}}</span>
+      <span class="tag">{{标签 2}}</span>
+      <span class="tag">{{标签 3}}</span>
+    </div>
+
+    <div class="footer">
+      <div class="price">
+        ¥{{限时价}}
+        <small>¥{{日常价}}</small>
+      </div>
+      <button class="cta-btn">立即下单</button>
+    </div>
+  </div>
+</body>
+</html>

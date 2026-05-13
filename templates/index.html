@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{产品名}} · 电商详情页</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =================================================
+       1. 主视觉海报区
+       ================================================= -->
+  <div class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <h1>{{主标题}}</h1>
+        <p class="subtitle">{{副标题}}</p>
+        <div>
+          <span class="tag">{{标签 1}}</span>
+          <span class="tag">{{标签 2}}</span>
+          <span class="tag">{{标签 3}}</span>
+        </div>
+        <div style="margin-top: 32px;">
+          <a href="#cta" class="btn">立即下单 · 新鲜尝鲜</a>
+        </div>
+      </div>
+      <img class="hero-image download-target" src="images/01_hero.jpg" alt="{{产品名}} 主图" data-filename="01_主视觉海报.jpg">
+    </section>
+  </div>
+
+  <!-- =================================================
+       2. 产品卖点卡片组（3-4 张）
+       ================================================= -->
+  <div class="container">
+    <section class="section">
+      <h2 class="section-title">为什么选择我们</h2>
+      <div class="features">
+        <div class="feature-card">
+          <div class="icon">🌱</div>
+          <h3>{{卖点 1 标题}}</h3>
+          <p>{{卖点 1 说明}}</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">✨</div>
+          <h3>{{卖点 2 标题}}</h3>
+          <p>{{卖点 2 说明}}</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🚚</div>
+          <h3>{{卖点 3 标题}}</h3>
+          <p>{{卖点 3 说明}}</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">💝</div>
+          <h3>{{卖点 4 标题}}</h3>
+          <p>{{卖点 4 说明}}</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =================================================
+       3. 产品细节特写
+       ================================================= -->
+  <div class="container">
+    <section class="section">
+      <h2 class="section-title">看得见的品质</h2>
+      <img class="hero-image download-target" src="images/02_detail.jpg" alt="细节特写" data-filename="02_产品细节特写.jpg" style="max-width: 800px; margin: 0 auto; display: block;">
+      <p style="text-align: center; margin-top: 24px; color: var(--text-secondary);">
+        {{细节描述：如"咬嚼脆甜，清爽不柴"}}
+      </p>
+    </section>
+  </div>
+
+  <!-- =================================================
+       4. 场景应用卡片组（3-4 个）
+       ================================================= -->
+  <div class="container">
+    <section class="section">
+      <h2 class="section-title">这样用更好吃</h2>
+      <div class="scenes">
+        <div class="scene-card">
+          <img class="scene-img download-target" src="images/03_scene_a.jpg" alt="场景 A" data-filename="03_场景应用_A.jpg">
+          <div class="scene-body">
+            <h3>{{场景 A 名称}}</h3>
+            <p class="scene-subtitle">{{场景 A 副标题}}</p>
+            <div>
+              <span class="tag">{{标签}}</span>
+              <span class="tag">{{标签}}</span>
+              <span class="tag">{{标签}}</span>
+            </div>
+          </div>
+        </div>
+        <div class="scene-card">
+          <img class="scene-img download-target" src="images/04_scene_b.jpg" alt="场景 B" data-filename="04_场景应用_B.jpg">
+          <div class="scene-body">
+            <h3>{{场景 B 名称}}</h3>
+            <p class="scene-subtitle">{{场景 B 副标题}}</p>
+            <div>
+              <span class="tag">{{标签}}</span>
+              <span class="tag">{{标签}}</span>
+            </div>
+          </div>
+        </div>
+        <div class="scene-card">
+          <img class="scene-img download-target" src="images/05_scene_c.jpg" alt="场景 C" data-filename="05_场景应用_C.jpg">
+          <div class="scene-body">
+            <h3>{{场景 C 名称}}</h3>
+            <p class="scene-subtitle">{{场景 C 副标题}}</p>
+            <div>
+              <span class="tag">{{标签}}</span>
+              <span class="tag">{{标签}}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =================================================
+       5+6. 产品规格 & 物流保障（并排）
+       ================================================= -->
+  <div class="container">
+    <section class="section">
+      <h2 class="section-title">规格 · 物流</h2>
+      <div class="specs">
+        <div>
+          <h3>📦 产品规格</h3>
+          <div class="spec-item"><span>净重</span><span>{{净重}}</span></div>
+          <div class="spec-item"><span>产地</span><span>{{产地}}</span></div>
+          <div class="spec-item"><span>包装</span><span>{{包装方式}}</span></div>
+          <div class="spec-item"><span>保质期</span><span>{{保质期}}</span></div>
+          <div class="spec-item"><span>适用人群</span><span>{{适用人群}}</span></div>
+        </div>
+        <div>
+          <h3>🚚 物流保障</h3>
+          <ul class="trust-list">
+            <li>整齐装箱，减少损耗</li>
+            <li>保护包装，避免碰撞</li>
+            <li>产地直发，新鲜到手</li>
+            <li>快乐验收，放心购买</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =================================================
+       7. 行动召唤 CTA
+       ================================================= -->
+  <div class="container">
+    <section class="cta" id="cta">
+      <h2>{{CTA 主标题：如"今日特惠 · 新鲜直达"}}</h2>
+      <div class="price">
+        ¥{{限时价}}
+        <span class="old">¥{{日常价}}</span>
+      </div>
+      <a href="#" class="btn">立即下单 · 新鲜尝鲜</a>
+      <a href="#" class="btn btn-outline">加入购物车</a>
+      <p style="color: var(--text-secondary); margin-top: 16px;">⏰ 限时 24 小时 · 已售 {{销量}} 单</p>
+    </section>
+  </div>
+
+  <!-- 一键下载按钮 -->
+  <button class="download-btn" onclick="downloadAllImages()">⬇ 一键下载全部图片</button>
+
+  <script src="download.js"></script>
+</body>
+</html>
